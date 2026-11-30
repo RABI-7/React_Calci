@@ -1,7 +1,7 @@
 # Ex04 Simple Calculator - React Project
 ## Date:14-03-2026
-## Name : 
-## Reg No :
+## Name : RABI BASKAR PRABURAJAN
+## Reg No : 212224040257
 
 ## AIM
 To  develop a Simple Calculator using React.js with clean and responsive design, ensuring a smooth user experience across different screen sizes.
@@ -48,10 +48,26 @@ Deploy the website.
 Upload to GitHub Pages for free hosting.
 
 ## PROGRAM
+```
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Simple Calculator</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
 
+```
 
 
 ## OUTPUT
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/1ab8f10f-6c47-44da-9f26-7fb38f8f3084" />
 
 
 ## RESULT
